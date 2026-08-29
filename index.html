@@ -1,0 +1,505 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Research Management System</title>
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <!-- font-wasome -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Owl Carousel -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.css" integrity="sha512-UTNP5BXLIptsaj5WdKFrkFov94lDx+eBvbKyoe1YAfjeRPC+gT5kyZ10kOHCfNZqEui1sxmqvodNUx3KbuYI/A==" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw==" crossorigin="anonymous" />
+    <!-- style.css -->
+    <link rel="stylesheet" href="css/master.css">
+</head>
+<body>
+    
+    <!-- preloder start -->
+    <div id="preloder"></div>
+    <!-- preloder end -->
+
+    <!-- nav start -->
+    <nav class="navbar navbar-light navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="images/wub_logo.png" alt=""></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav m-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about_section">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#department_section" id="navbarDropdown" role="button" data-toggle="dropdown">
+                            Department
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <a class="dropdown-item" href="cse.html">CSE</a>
+                            <a class="dropdown-item" href="civil.html">CIVIL</a>
+                            <a class="dropdown-item" href="eee.html">EEE</a>
+                            <a class="dropdown-item" href="business.html">BUSINESS ADMINISTRATION</a>
+                            <a class="dropdown-item" href="mte.html">MTE</a>
+                            <a class="dropdown-item" href="pharmacy.html">PHARMACY</a>
+                            <a class="dropdown-item" href="thm.html">BBA in THM</a>
+                            <a class="dropdown-item" href="textile.html">TEXTILE</a>
+                            <a class="dropdown-item" href="eee.html">ENGLISH</a>
+                            <a class="dropdown-item" href="low.html">LOW</a>
+                            <a class="dropdown-item" href="architevture.html">ARCHITECTURE</a>
+                            <a class="dropdown-item" href="education.html">EDUCATION</a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact_section">Contact</a>
+                    </li>
+                </ul>
+                <div class="login">
+                    <a href="login.html">login/regestion</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- nav end -->
+
+
+    <!-- banner start -->
+    <section class="banner smooth" id="banner_section">
+        <div class="owl-carousel owl-theme">
+            <div class="slide-content">
+                <img src="images/cse_banner.jpg" alt="">
+                <div class="banner_overlay">
+                    <div class="banner_overlay_text">
+                        <h1>DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING</h1>
+                        <p>Department of Computer Science and Engineering provides American system of education ensuring quality education,training and research facilities for the emancipation of the self.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="slide-content">
+                <img src="images/civil_banner.jpg" alt="not found">
+                <div class="banner_overlay">
+                    <div class="banner_overlay_text">
+                        <h1>DEPARTMENT OF CIVIL ENGINEERING</h1>
+                        <p>The field of Civil Engineering is probably the broadest of all the Engineering fields, or it deals with the creation,improvement, and protection of the communal environment.
+                        <p>
+                    </div>
+                </div>
+            </div>
+            <div class="slide-content">
+                <img src="images/eee_banner.jpg" alt="not found">
+                <div class="banner_overlay">
+                    <div class="banner_overlay_text">
+                        <h1>DEPARTMENT OF ELECTRICAL AND ELECTRONICS ENGINEERING</h1>
+                        <p>The Department of Electrical and Electronic Engineering at World University of Bangladesh was established in 2003 under the faculty of Engineering and Science.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="slide-content">
+                <img src="images/low.jpg" alt="not found">
+                <div class="banner_overlay">
+                    <div class="banner_overlay_text">
+                        <h1>DEPARTMENT OF LAW</h1>
+                        <p>The Department of Law of WUB was established in 2004. Currently we have about 350 students and more than 1000 students have graduated from our Department. We are offering LLB and LLM Programs in the Department of Law.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="slide-content">
+                <img src="images/business_banner.jpg" alt="not found">
+                <div class="banner_overlay">
+                    <div class="banner_overlay_text">
+                        <h1>DEPARTMENT OF BUSINESS ADMINISTRATION</h1>
+                        <p>The Department of Business Administration came into being in the year 2003 when the World University of Bangladesh formally started its operations.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="slide-content">
+                <img src="images/pharmacy_banner.jpg" alt="not found">
+                <div class="banner_overlay">
+                    <div class="banner_overlay_text">
+                        <h1>DEPARTMENT OF PHARMACY</h1>
+                        <p>The Department of Pharmacy of the World University of Bangladesh offers the degree of B. Pharm. (Hon’s).Bachelor of Pharmacy (Hon’s) is a four-year course that has been designed for students.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- banner end -->
+
+
+    <!-- about start -->
+    <section class="about smooth" id="about_section">
+        <div class="container">
+            <div class="header">
+                <h2>About</h2>
+                <div class="line_custom">
+                    <div class="line"></div>
+                    <div class="line_icon">
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <div class="line"></div>
+                </div>
+            </div>
+            <div class="about_element">
+                <p>
+                    Research plays an important role in discovering new treatments, and making sure that we use existing treatments in the
+                    best possible ways. Research can find answers to things that are unknown, filling gaps in knowledge and changing the way
+                    that healthcare professionals work. As we know every university student make their research in their last stage .Faculty
+                    to be active in research because they can convey to students then state-of-the-art content of a field. We also believe
+                    that it is through research that major contributions to the common good are made by universities. One of the big
+                    advantages of enrolling at a research university is that you can learn directly from your scientific idols and mentors.
+                    Because these faculty are usually experts in their specialized fields, they're natural go-to sources of advanced
+                    knowledge. Developing and maintaining undergraduate research programs benefits students, faculty mentors, and the
+                    university. Incorporating a research component along with a sound academic foundation enables students to develop
+                    independent critical thinking skills along with oral and written communication skills.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- about end -->
+
+
+    <!-- department end -->
+    <section class="department smooth" id="department_section">
+        <div class="container">
+            <div class="header">
+                <h2>Department</h2>
+                <div class="line_custom">
+                    <div class="line"></div>
+                    <div class="line_icon">
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <div class="line"></div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <div class="card_image">
+                            <img class="card-img-top" src="images/cse.jpg" alt="Card image cap">
+                        </div>
+                        <div class="card-body">
+                            <div class="cse">
+                                <h5 class="card-title">CSE</h5>
+                                <p class="card-text">Department of Computer Science and Engineering provides American system of education ensuring
+                                quality education,training and research facilities for the emancipation of the self.</p>
+                                <a href="cse.html" class="btn btn-primary">Project report</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <div class="card_image">
+                            <img class="card-img-top" src="images/eee.jpg" alt="Card image cap">
+                        </div>
+                        <div class="card-body">
+                            <div class="eee">
+                                <h5 class="card-title">EEE</h5>
+                                <p class="card-text">The Department of Electrical and Electronic Engineering at World University of Bangladesh was established in 2003 under the faculty of Engineering and Science.</p>
+                                <a href="eee.html" class="btn btn-primary">Project report</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <div class="card_image">
+                            <img class="card-img-top" src="images/civil.jpg" alt="Card image cap">
+                        </div>
+                        <div class="card-body">
+                            <div class="civil">
+                                <h5 class="card-title">CIVIL</h5>
+                                <p class="card-text">The field of Civil Engineering is probably the broadest of all the Engineering fields, or it deals with the creation,improvement, and protection of the communal environment.</p>
+                                <a href="civil.html" class="btn btn-primary">Project report</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <div class="card_image">
+                            <img class="card-img-top" src="images/business.jpg" alt="Card image cap">
+                        </div>
+                        <div class="card-body">
+                            <div class="business">
+                                <h5 class="card-title">BUSINESS</h5>
+                                <p class="card-text">The Department of Business Administration came into being in the year 2003 when the World University of Bangladesh formally started its operations.</p>
+                                <a href="business.html" class="btn btn-primary">Project report</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <div class="card_image">
+                            <img class="card-img-top" src="images/pharmacy.jpg" alt="Card image cap">
+                        </div>
+                        <div class="card-body">
+                            <div class="pharmacy">
+                                <h5 class="card-title">PHARMACY</h5>
+                                <p class="card-text">The Department of Pharmacy of the World University of Bangladesh offers the degree of B. Pharm. (Hon’s). Bachelor of Pharmacy (Hon’s) is a four-year course that has been designed for students.</p>
+                                <a href="pharmacy.html" class="btn btn-primary">Project report</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <div class="card_image">
+                            <img class="card-img-top" src="images/textile.jpg" alt="Card image cap">
+                        </div>
+                        <div class="card-body">
+                            <div class="textile">
+                                <h5 class="card-title">TEXTILE</h5>
+                                <p class="card-text">Textile and Apparel industry is the leading and most expanding sector in Bangladesh. This sector is unparalleled till today in terms of earning foreign currency, production and employment scopes in our country.</p>
+                                <a href="textile.html" class="btn btn-primary">Project report</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <div class="card_image">
+                            <img class="card-img-top" src="images/low.jpg" alt="Card image cap">
+                        </div>
+                        <div class="card-body">
+                            <div class="low">
+                                <h5 class="card-title">LOW</h5>
+                                <p class="card-text">The Department of Law of WUB was established in 2004. Currently we have about 350 students and more than 1000 students have graduated from our Department. We are offering LLB and LLM Programs in the Department of Law.</p>
+                                <a href="low.html" class="btn btn-primary">Project report</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <div class="card_image">
+                            <img class="card-img-top" src="images/thm.png" alt="Card image cap">
+                        </div>
+                        <div class="card-body">
+                            <div class="thm">
+                                <h5 class="card-title">BBA in THM</h5>
+                                <p class="card-text">The Department of Tourism and Hospitality Management started its journey as the youngest new department of WUB under the Faculty of Business Studies from summer semester in 2013 with only 9 students in its 1st batch of BBA in THM program.</p>
+                                <a href="thm.html" class="btn btn-primary">Project report</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <div class="card_image">
+                            <img class="card-img-top" src="images/mte.jpg" alt="Card image cap">
+                        </div>
+                        <div class="card-body">
+                            <div class="mte">
+                                <h5 class="card-title">MECHATRONICS</h5>
+                                <p class="card-text">To prosper and to speed up the cycle of development in order to eliminate poverty, the most useful and advanced technological branch today is Mechatronics Engineering (MTE).</p>
+                                <a href="mte.html" class="btn btn-primary">Project report</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <div class="card_image">
+                            <img class="card-img-top" src="images/english.jpg" alt="Card image cap">
+                        </div>
+                        <div class="card-body">
+                            <div class="english">
+                                <h5 class="card-title">ENGLISH</h5>
+                                <p class="card-text">Since its inception in January 2007, the Department of English has been offering BA and MA in English for both regular students and professionals. At the moment, it has twenty two in-house faculty members.</p>
+                                <a href="english.html" class="btn btn-primary">Project report</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <div class="card_image">
+                            <img class="card-img-top" src="images/architecture.jpg" alt="Card image cap">
+                        </div>
+                        <div class="card-body">
+                            <div class="architecture">
+                                <h5 class="card-title">ARCHITECTURE</h5>
+                                <p class="card-text">Department of Architecture is committed to make graduate for future professionals of having strong design perception and analytical skills, aesthetics and advance technological knowledge as well as functional, contextual, economical,
+                                ethical.</p>
+                                <a href="architevture.html" class="btn btn-primary">Project report</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card">
+                        <div class="card_image">
+                            <img class="card-img-top" src="images/education.jpg" alt="Card image cap">
+                        </div>
+                        <div class="card-body">
+                            <div class="education">
+                                <h5 class="card-title">EDUCATION</h5>
+                                <p class="card-text">Department of Education is Under Constructions</p>
+                                <a href="education.html" class="btn btn-primary">Project report</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- department end -->
+
+
+    <!-- contact start -->
+    <section class="contact smooth" id="contact_section">
+        <div class="container">
+            <div class="header">
+                <h2>Contact</h2>
+                <div class="line_custom">
+                    <div class="line"></div>
+                    <div class="line_icon">
+                        <i class="fa fa-star"></i>
+                    </div>
+                    <div class="line"></div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-5">
+                    <div class="contact_info">
+                        <div class="info_item">
+                            <div class="icon">
+                                <i class="fa fa-map-marker"></i>
+                            </div>
+                            <div class="info_content">
+                                <h6>Address</h6>
+                                <address>
+                                    Plot # 3/A, Road # 4, <br>
+                                    Dhanmondi, Dhaka - 1205
+                                </address>
+                            </div>
+                        </div>
+                        <div class="info_item">
+                            <div class="icon">
+                                <i class="fa fa-mobile"></i>
+                            </div>
+                            <div class="info_content">
+                                <h6>Phone</h6>
+                                <h5>+8801752102855, <br>
+                                +8801955384008</h5>
+                            </div>
+                        </div>
+                        <div class="info_item">
+                            <div class="icon">
+                                <i class="fa fa-envelope-o"></i>
+                            </div>
+                            <div class="info_content">
+                                <h6>E-mail</h6>
+                                <h5>
+                                    <a href="mailto: info@wub.edu.bd">info@wub.edu.bd</a>
+                                </h5>
+                            </div>
+                        </div>
+                        <div class="social_link">
+                            <ul>
+                                <li><a href="https://www.facebook.com/wubedubd/" target="_blank"><i class="fa fa-facebook"></i></a></li>
+                                <li><a href="https://twitter.com/worldunibd" target="_blank"><i class="fa fa-twitter"></i></a></li>
+                                <li><a href="https://www.pinterest.com/wubedubd/_created/" target="_blank"><i class="fa fa-pinterest-p"></i></a></li>
+                                <li><a href="https://plus.google.com/106445054811087130410/posts" target="_blank"><i class="fa fa-google-plus"></i></a></li>
+                                <li><a href="https://www.youtube.com/channel/UCYTLrU3XLyEnZOq64gc9JWg" target="_blank"><i class="fa fa-youtube"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <div class="map-container">
+                        <iframe class="map"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3649.087372237515!2d90.36906621486261!3d23 851030990841846!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c153ee1c404d%3A0xf7cb74ac40aac10f!2sWorld%20University%20of%20Bangladesh!5e0!3m2!1sen!2sbd!4v1627827436647!5m2!1sen!2sbd"
+                        ></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- contact end -->
+
+
+    <!-- footer start -->
+    <footer>
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-xl-3 col-lg-6 col-md-6 col-sm-6">
+                    <div class="footer-logo">
+                        <a href="https://wub.edu.bd/">
+                            <img src="https://wub.edu.bd/assets/images/wub-logo.png"  title="Logo World University of Bangladesh" class="img-fluid">
+                        </a>
+                    </div>
+                </div>    
+                <div class="col-xl-9 col-lg-6 col-md-6 col-sm-6">
+                    <div class="row">
+                        <div class="col">
+                            <div class="footer-social-icon">
+                                <ul>
+                                    <li class="get-social">GET SOCIAL</li>
+                                    <li><a href="https://www.facebook.com/wubedubd/" target="_blank"><i class="fa fa-facebook"></i></a> </li>
+                                    <li><a href="https://www.pinterest.com/wubedubd/?autologin=true&amp;etslf=10758&amp;eq=world%20univ" target="_blank"><i class="fa fa-pinterest-p"></i></a></li>
+                                    <li><a href="https://twitter.com/worldunibd" target="_blank"><i class="fa fa-twitter"></i></a></li>
+                                    <li><a href="https://plus.google.com/106445054811087130410/posts" target="_blank"><i class="fa fa-google-plus"></i></a></li>
+                                    <li><a href="https://www.youtube.com/channel/UCYTLrU3XLyEnZOq64gc9JWg" target="_blank"><i class="fa fa-youtube" ></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col">
+                            <div class="send-email">
+                                <form action="https://wub.edu.bd/main/subscribe" class="form-inline" method="post"
+                                    accept-charset="utf-8">
+                                    <input type="hidden" name="csrf_token" value="ddbb279aab94c0445a592a0d5e8374c9">
+                                    <div class="form-group mx-sm-3">
+                                        <label for="email" class="sr-only">Email</label>
+                                        <input type="email" name="email" class="form-control" id="email" placeholder="Enter Your Email" required="">
+                                    </div>
+                                    <button type="submit" class="btn btn-warning"><strong>SUBSCRIBE</strong></button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col">
+                            <div class="copy-right">
+                                <p>
+                                    © Copyright 2021, All rights reserved.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer end -->
+
+
+    <!-- back to top start  -->
+    <a href="" class="back_to_top" id="back_to_top">
+        <i class="fa fa-arrow-up"></i>
+    </a>
+    <!-- back to top end  -->
+
+
+    <!-- jquery -->
+    <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+    <!-- bootstrap -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+    <!-- Owl Carousel -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <!-- app.js  -->
+    <script src="js/app.js"></script>
+    <!-- index.js -->
+    <script src="js/index.js"></script>
+</body>
+</html>
